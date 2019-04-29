@@ -1,4 +1,4 @@
-# **Welcome to the AliceAdventure2018 wiki!**
+# **Welcome to the Another Alice Adventure wiki!**
 
 AliceAdventure2018 is a 2D game engine designed specifically for creating drag-and-click adventure games. Our target audiences are teenagers who want to create their own games but have no idea where to start. This app can lead you through gameplay "programming" process step by step in a very easy way, and you can learn basic game design principles and computer science concepts.
 
