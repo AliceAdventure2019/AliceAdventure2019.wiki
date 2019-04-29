@@ -49,12 +49,14 @@ PuzzleList is a list of puzzle modules, which is composed of:
 - **id**: `number` The id of this puzzle module.
 
 - **type**: `{number, number, number, number}` The type of this puzzle module. For all entries, -1 stands for not used.
+
   | Index | Data Type | Description |
-  |---|---|---|
+  |-------|-----------|-------------|
   | 0 | number | Indicate what the goal is. 0 = go to a scene, 1 = get an item.
   | 1 | number | Indicate how to reach this goal. 0 = By entering through an entrance, 1 = by picking it up, 2 = by collecting it from a container, 3 = by trading with a character.
   | 2 | number | Indicate if it is locked/guarded. 4 = it is locked/guarded, 5 = it is not locked/guarded.
   | 3 | number | Indicate how to access it. 0 = by using a key, 1 = by inputting a password, 3 = by giving something to the guard, 4 = by operating a trigger.
+
   &nbsp;&nbsp;Example:
   - `{0, 0, 4, 1}` means go to a scene by entering through an entrance which is locked by password.
   - `{1, 2, 5, -1}` means get an item by collecting it from an unlocked container (-1 at last index because there is no lock/guard for the container).
@@ -83,26 +85,28 @@ SoundList is a list of all sounds can be chosen as a puzzle module's customized 
 
 - **name**: `string` The name of this sound file.
 
-- **src**: `path` The path of this sound file. All sounds coming with this tool are using relative directory, however user imported sounds are using the file's actual directory in user's disk. By this nature, even though the imported sounds will be copied into the build, however the`JSON` file only will not let user use the imported sound in editor if using different device. It is a potential feature that can be added in the future.
+- **src**: `path` The path of this sound file. All sounds coming with this tool are using relative directory, however user imported sounds are using the file's actual directory in user's disk. By this nature, even though the imported sounds will be copied into the build, however the `JSON` file only will not let user use the imported sound in editor if using different device. It is a potential feature that can be added in the future.
 
 ## Settings
 
 Settings are the game settings which specifies the following properties:
 
-- **resWidth**, **resHeight**: `[number]` The resolution width and height for the game canvas. The resolution is 1024 x 576.
+- **resWidth**, **resHeight**: `number` The resolution width and height for the game canvas. The resolution is 1024 x 576.
 
-- **inventoryGridNum**: `[number]` the size of one page of the inventory.
+- **inventoryGridNum**: `number` the size of one page of the inventory.
 
-- **startScene**: `[number]` the id of the initial scene of the game.
+- **startScene**: `number` the id of the initial scene of the game.
 
-- **projectName**: `[string]` the name of this game.
+- **projectName**: `string` the name of this game.
 
 ## ProjectData
 
 The project data for the front end.
 
-- **idCounter**: `[number]` the current (last) id this project is using. The id is always accumulating even if the user deletes an object / scene / interaction.
+- **idCounter**: `number` the current (last) id this project is using. The id is always accumulating even if the user deletes an object / scene / interaction.
 
-- **viewWidth**, **viewHeight**: `[number]` the width and the height of the canvas in the editor. So the actual position in the game.js file should be
+- **viewWidth**, **viewHeight**: `number` the width and the height of the canvas in the editor. So the actual position in the game.js file should be
+
   &nbsp;`x = saved_x * resWidth / viewWdith;`
+
   &nbsp;`y = saved_y * resHeight / viewHeight;`
