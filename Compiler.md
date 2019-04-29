@@ -1,5 +1,3 @@
-# Compiler
-
 ## Overview
 
 The compiler takes `.aap` file from the front-end to generate `.js` and `.html` game files, and include all required assets and scripts to the build directory.
