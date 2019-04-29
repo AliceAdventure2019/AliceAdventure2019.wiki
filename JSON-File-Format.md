@@ -34,7 +34,7 @@ ObjectList is a list of object properties. In AliceAdventure, each object must h
 
 - **bindScene**: `number` The id of the scene that this object belongs to.
 
-- **description**: `[string` The description (hint for player) of this object.
+- **description**: `string` The description (hint for player) of this object.
 
 - **conversation**: `string` The conversation happened for this object.
 
