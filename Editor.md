@@ -1,0 +1,1 @@
+The editor is based on Vue.js. It renders the pages, binds all the data and controls all the interactions. Besides the Vue library, the project also built some utilities to make event management and file management easier.
