@@ -18,4 +18,5 @@
 - [Object and Scene](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Object-and-Scene)
 - [Game Modules](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Game-Modules)
 - [Puzzles](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Puzzles)
-- [Add New Puzzles](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Add-New-Puzzles)
+
+# [Add New Puzzles](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Add-New-Puzzles)
