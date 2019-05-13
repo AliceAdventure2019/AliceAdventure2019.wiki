@@ -18,4 +18,4 @@
 - [Game Modules](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Game-Modules)
 - [Puzzles](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Puzzles)
 
-# [New Puzzles](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Add-New-Puzzles)
+# [New Puzzles](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/New-Puzzles)
