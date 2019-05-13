@@ -4,7 +4,6 @@
 
 - [Model](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Editor-Model)
 - [View](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Editor-View)
-- [Controller](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Editor-Controller)
 
 # [Compiler](https://github.com/AliceAdventure2019/AliceAdventure2019/wiki/Compiler)
 
